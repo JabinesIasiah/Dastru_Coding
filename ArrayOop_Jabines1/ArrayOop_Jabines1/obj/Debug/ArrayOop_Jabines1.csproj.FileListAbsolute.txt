@@ -1,0 +1,15 @@
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.csproj.AssemblyReference.cache
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.exe.config
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.exe
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.pdb
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.exe
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.pdb
+C:\Users\admin\source\repos\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.exe.config
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.exe.config
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.exe
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\bin\Debug\ArrayOop_Jabines1.pdb
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.exe
+C:\Users\ACT-STUDENT\Desktop\ArrayOop_Jabines1\ArrayOop_Jabines1\obj\Debug\ArrayOop_Jabines1.pdb
