@@ -6,6 +6,10 @@ using System.Threading.Tasks;
 
 namespace ArrayOop_Jabines1
 {
+    //Name: Jabines, Iasiah James D.
+    //Activity Name: Array of Object OOP
+
+
     public class Program
     {
         static void Main(string[] args)
